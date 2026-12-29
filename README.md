@@ -1,6 +1,6 @@
 # Hi, I'm Subash Ray
 
-**Full-Stack & Cross-Platform Software Engineer from Nepal** · Undergraduate at [NCIT (Nepal College of Information Technology)](https://github.com/Nepal-College-of-Information-Technology)
+**Full-Stack & Cross-Platform Software Engineer from Nepal** · Graduate of [NCIT (Nepal College of Information Technology)](https://github.com/Nepal-College-of-Information-Technology)
 
 I design and build production-oriented web, mobile, and backend systems with a focus on clean architecture, real-time workflows, and solving real-world operational problems in Nepal.
 
